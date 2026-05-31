@@ -1,11 +1,14 @@
-stored_pass = "1234"
-entered_pass = input('inter your password: ')
+users = {
+    "reza" : "1234",
+    "sara" : "4567",
+    "koko" : "8910"
+}
+entered_username = input("please enter your username : ")
+entered_password = input("please enter your password : ")
 
-#stored_pass = 1234
-#entered_pass = int(input('inter your password: '))
+while entered_username not in users or users[entered_username] != entered_password:
+    print("your username or password is wrong please try again!😥")
+    entered_username = input("please enter your username : ")
+    entered_password = input("please enter your password : ")
 
-while entered_pass != stored_pass :
-    print("wrong! please try again!")
-    entered_pass = input('inter your password: ')
-
-print("correct! logged in successfully")
+print("you logged in successfully!!🤩")
